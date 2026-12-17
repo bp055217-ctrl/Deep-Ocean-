@@ -2,8 +2,7 @@
 // Supabase Dashboard → Connect → Framework / client library.
 // Never paste a secret or service_role key in a website file.
 const SUPABASE_URL = "https://mjroxpitqkihehbtoqbi.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY =
-  "sb_publishable_ZinhhW8FVs8G5KlqR2sUqQ_zntJiNho";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_ZinhhW8FVs8G5KlqR2sUqQ_zntJiNho";
 
 if (
   SUPABASE_URL.startsWith("https://") &&
@@ -13,6 +12,6 @@ if (
 ) {
   window.deepOceanSupabase = window.supabase.createClient(
     SUPABASE_URL,
-    SUPABASE_PUBLISHABLE_KEY,
+    SUPABASE_PUBLISHABLE_KEY
   );
 }

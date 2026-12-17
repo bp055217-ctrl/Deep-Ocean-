@@ -9,7 +9,7 @@
 <body>
   <header class="site-header">
     <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">≋</span><span><strong>Deep Ocean</strong><small>Explore · Discover · Protect</small></span></a>
-    <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#features">Explore</a><a href="index.html#species">Species</a><a href="index.html#gallery">Gallery</a><a href="index.html#about">Contact</a></nav>
+    <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#explore">Explore</a><a href="index.html#species">Species</a><a href="index.html#gallery">Gallery</a><a href="./contact.html">Contact</a></nav>
   </header>
   <main class="auth-shell">
     <section class="scene scene-reef" aria-label="Colorful coral reef and fish">
@@ -18,16 +18,19 @@
     <section class="form-side" aria-labelledby="form-title">
       <div class="form-wrap">
         <p class="overline">WELCOME BACK</p><h2 id="form-title">Welcome back.</h2><p class="intro">Log in to explore the ocean with us.</p>
-        <form>
+        <form id="auth-form">
           <label for="email">Email address</label><input id="email" type="email" name="email" autocomplete="email" placeholder="Enter your email address" required>
           <label for="password">Password</label><input id="password" type="password" name="password" autocomplete="current-password" placeholder="Enter your password" required>
-          <div class="form-options"><label class="check"><input type="checkbox" name="remember"> Remember me</label></div>
-          <button type="button">Log in</button>
+
+          <button type="submit">Log in</button>
         </form>
         <p class="switch">New to Deep Ocean? <a href="create-account.html">Create an account →</a></p>
-        <p class="demo-note">Design preview. Account login needs a backend.</p>
+        <p id="auth-status" class="auth-status" role="status" aria-live="polite"></p>
       </div>
     </section>
   </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="auth.js" defer></script>
 </body>
 </html>
