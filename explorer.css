@@ -1,0 +1,242 @@
+.explorer-page {
+  --explore-gutter: clamp(24px, 4.7vw, 76px);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: var(--bg, #031629);
+  color: var(--text, #f4f8ff);
+}
+
+.explorer-page .explore-hero {
+  display: flex;
+  align-items: center;
+  min-height: 445px;
+  padding: 45px var(--explore-gutter);
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(1, 15, 30, 0.98),
+      rgba(1, 18, 34, 0.86) 35%,
+      rgba(1, 25, 45, 0.34)
+    ),
+    url("https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&fit=crop&w=2200&q=85")
+      center 46% / cover no-repeat,
+    #04243c;
+}
+
+.explorer-page .explore-hero-content {
+  width: 100%;
+  max-width: 820px;
+  min-width: 0;
+}
+
+.explorer-page .explore-hero h1 {
+  margin: 0 0 19px;
+  font-size: clamp(42px, 4.3vw, 66px);
+  font-weight: 800;
+  line-height: 1.03;
+  letter-spacing: -2.3px;
+  color: var(--text);
+}
+
+.explorer-page .explore-hero h1 span {
+  color: var(--cyan);
+}
+
+.explorer-page .explore-description {
+  max-width: 650px;
+  margin: 0;
+  color: #d1e0ef;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.explorer-page .topics-section {
+  padding: 40px var(--explore-gutter) 48px;
+}
+
+.explorer-page .topics-section > h2,
+.explorer-page .ocean-facts > h2 {
+  margin: 0 0 24px;
+  color: var(--text);
+  font-size: 29px;
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.explorer-page .topic-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+.explorer-page #subtopic1 {
+  margin-bottom: 24px;
+}
+
+.explorer-page .topic-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #06213a;
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+
+.explorer-page .topic-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--cyan);
+}
+
+.explorer-page .topic-card > img {
+  display: block;
+  flex-shrink: 0;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: var(--panel);
+}
+
+.explorer-page .topic-copy {
+  flex: 1;
+  min-height: 156px;
+  padding: 20px;
+}
+
+.explorer-page .topic-copy h3 {
+  margin: 0 0 9px;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.explorer-page .topic-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.explorer-page .ocean-facts {
+  padding: 40px var(--explore-gutter) 48px;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.explorer-page .facts-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.explorer-page .facts-list li {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.explorer-page a:focus-visible,
+.explorer-page button:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+  .explorer-page .topic-card > img {
+    height: 200px;
+  }
+  .explorer-page .facts-list {
+    gap: 16px;
+  }
+  .explorer-page .facts-list li {
+    padding: 16px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 780px) {
+  .explorer-page {
+    --explore-gutter: 24px;
+  }
+  .explorer-page .explore-hero {
+    min-height: 490px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-position:
+      center,
+      58% center;
+  }
+  .explorer-page .explore-hero h1 {
+    letter-spacing: -1.5px;
+  }
+  .explorer-page .topics-section,
+  .explorer-page .ocean-facts {
+    padding-top: 32px;
+    padding-bottom: 36px;
+  }
+  .explorer-page .topic-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .explorer-page #subtopic1 {
+    margin-bottom: 20px;
+  }
+  .explorer-page .topic-card > img {
+    height: 220px;
+  }
+  .explorer-page .topic-copy {
+    min-height: 0;
+  }
+  .explorer-page .facts-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 500px) {
+  .explorer-page .explore-hero {
+    min-height: 500px;
+  }
+  .explorer-page .explore-hero h1 {
+    font-size: clamp(32px, 8.5vw, 43px);
+  }
+  .explorer-page .explore-description {
+    font-size: 14px;
+  }
+  .explorer-page .topics-section > h2,
+  .explorer-page .ocean-facts > h2 {
+    font-size: 25px;
+  }
+  .explorer-page .topic-card > img {
+    height: 190px;
+  }
+  .explorer-page .topic-copy {
+    padding: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.explorer-page) {
+    scroll-behavior: auto;
+  }
+  .explorer-page .topic-card {
+    transition: none;
+  }
+  .explorer-page .topic-card:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,476 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --bg: #031629;
+  --panel: #041d34;
+  --line: rgba(86, 181, 224, 0.18);
+  --cyan: #08b9ee;
+  --text: #f4f8ff;
+  --muted: #b6cbe0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 86px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  padding: 0 clamp(24px, 4.7vw, 76px);
+  background: #031b31;
+  border-bottom: 1px solid rgba(89, 177, 220, 0.16);
+  position: relative;
+  z-index: 5;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  font-size: 47px;
+  line-height: 0.8;
+  color: var(--cyan);
+  font-weight: 800;
+  transform: rotate(-10deg);
+  display: inline-block;
+  letter-spacing: -13px;
+  width: 62px;
+  text-shadow: 0 0 20px rgba(8, 185, 238, 0.25);
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brand-copy strong {
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+
+.brand-copy small {
+  font-size: 11px;
+  color: #9fb8d1;
+  letter-spacing: 0.2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(15px, 2vw, 31px);
+  margin-left: auto;
+}
+
+.nav-links a {
+  color: #c6d5e5;
+  font-size: 13px;
+  padding: 29px 0 25px;
+  border-bottom: 2px solid transparent;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--cyan);
+  color: #00233a;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 15px 25px;
+  border-radius: 10px;
+  transition:
+    transform 0.2s,
+    filter 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 11px;
+  font-size: 20px;
+}
+
+.site-footer {
+  min-height: 68px;
+  padding: 14px clamp(24px, 4.7vw, 76px);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-top: 1px solid var(--line);
+  background: #021426;
+}
+
+.footer-brand .brand-mark {
+  font-size: 32px;
+  width: 43px;
+}
+
+.footer-brand .brand-copy strong {
+  font-size: 14px;
+}
+
+.copyright {
+  margin-left: auto;
+  color: #9fb5ca;
+  font-size: 10px;
+}
+
+.climate-page {
+  --climate-gutter: clamp(24px, 4.7vw, 76px);
+  min-height: 100vh;
+}
+
+.climate-page .climate-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 44px;
+  min-height: 445px;
+  padding: 45px var(--climate-gutter);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.climate-page .climate-hero-content,
+.climate-page .climate-hero-image {
+  min-width: 0;
+}
+
+.climate-page .climate-hero h1 {
+  margin: 0 0 19px;
+  color: var(--text);
+  font-size: clamp(42px, 4.3vw, 66px);
+  font-weight: 800;
+  line-height: 1.03;
+  letter-spacing: -2.3px;
+}
+
+.climate-page .climate-hero h1 span {
+  color: var(--cyan);
+}
+
+.climate-page .climate-hero p {
+  max-width: 470px;
+  margin: 0 0 24px;
+  color: #d1e0ef;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.climate-page .climate-hero-image img {
+  display: block;
+  width: 100%;
+  height: clamp(260px, 27vw, 360px);
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.climate-page .container {
+  padding: 40px var(--climate-gutter) 48px;
+}
+
+.climate-page h2 {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 29px;
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.climate-page .section-intro {
+  max-width: 850px;
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.climate-page .card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.climate-page .card,
+.climate-page .impact-box,
+.climate-page .help-section {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.climate-page .card {
+  padding: 18px;
+}
+
+.climate-page .card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  margin-bottom: 16px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.climate-page h3 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.climate-page .card p,
+.climate-page .impact-text p,
+.climate-page .help-section p,
+.climate-page .help-section li {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.climate-page .impact-box {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+.climate-page .impact-box:last-child {
+  margin-bottom: 0;
+}
+
+.climate-page .impact-box img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.climate-page .help-section {
+  width: calc(100% - var(--climate-gutter) - var(--climate-gutter));
+  margin: 0 auto 48px;
+  padding: 30px;
+}
+
+.climate-page .help-section ul {
+  margin: 15px 0 0;
+  padding-left: 22px;
+}
+
+.climate-page .help-section li + li {
+  margin-top: 10px;
+}
+
+.climate-page a:focus-visible,
+.climate-page button:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+  .site-header {
+    gap: 14px;
+  }
+  .brand-copy strong {
+    font-size: 19px;
+  }
+  .brand-mark {
+    width: 50px;
+    font-size: 40px;
+  }
+  .nav-links {
+    gap: 14px;
+  }
+  .nav-links a {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 780px) {
+  .site-header {
+    height: 72px;
+    padding: 0 22px;
+  }
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 71px;
+    left: 0;
+    right: 0;
+    padding: 10px 22px 18px;
+    background: #031a30;
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .nav-links.is-open {
+    display: flex;
+  }
+  .nav-links a {
+    padding: 12px 3px;
+    border-bottom: 1px solid rgba(86, 181, 224, 0.1);
+  }
+  .site-footer {
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+  .copyright {
+    margin-left: 0;
+    width: 100%;
+  }
+  .climate-page {
+    --climate-gutter: 24px;
+  }
+  .climate-page .climate-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    min-height: 0;
+    padding-top: 40px;
+    padding-bottom: 36px;
+  }
+  .climate-page .climate-hero h1 {
+    letter-spacing: -1.5px;
+  }
+  .climate-page .climate-hero-image img {
+    height: 280px;
+  }
+  .climate-page .container {
+    padding-top: 32px;
+    padding-bottom: 36px;
+  }
+  .climate-page .card-grid,
+  .climate-page .impact-box {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .climate-page .impact-box img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 500px) {
+  .brand-mark {
+    width: 43px;
+    font-size: 35px;
+  }
+  .brand-copy strong {
+    font-size: 17px;
+  }
+  .brand-copy small {
+    font-size: 9px;
+  }
+  .climate-page .climate-hero h1 {
+    font-size: 43px;
+  }
+  .climate-page .climate-hero p {
+    font-size: 14px;
+  }
+  .climate-page .climate-hero-image img {
+    height: 220px;
+  }
+  .climate-page h2 {
+    font-size: 25px;
+  }
+  .climate-page .help-section {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .button,
+  .nav-links a {
+    transition: none;
+  }
+}
+.climate-next {
+  border-top: 1px solid var(--line);
+}
+.next-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.button-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--cyan);
+}
+.menu-check {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.menu-label {
+  font-size: 13px;
+}
+.menu-toggle {
+  cursor: pointer;
+}
+.menu-check:focus-visible + .menu-toggle {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+@media (max-width: 780px) {
+  .menu-check:checked ~ .nav-links {
+    display: flex;
+  }
+}

@@ -1,0 +1,113 @@
+.intro {
+  text-align: center;
+  padding: 42px 20px 38px;
+}
+.intro h2 {
+  font-size: clamp(38px, 5vw, 66px);
+  margin: 0;
+}
+.intro span,
+.contact h3 span,
+.college h3 span {
+  color: var(--cyan);
+}
+.intro h4 {
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 10px 0 0;
+}
+
+.content-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 26px;
+  width: min(1280px, calc(100% - 48px));
+  margin: 0 auto 50px;
+}
+
+.contact,
+.college {
+  min-width: 0;
+  border: 2px solid var(--cyan);
+  border-radius: 22px;
+  padding: 25px;
+  background: rgba(4, 29, 52, 0.75);
+}
+.contact h3,
+.college h3 {
+  font-size: 27px;
+  margin: 0 0 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #326d89;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.members {
+  min-width: 0;
+  padding: 20px 12px;
+  text-align: center;
+  border: 1px solid #167b9c;
+  border-radius: 14px;
+  background: rgba(0, 33, 55, 0.55);
+}
+.member-icon {
+  width: 58px;
+  height: 58px;
+  border: 2px solid var(--cyan);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+  font-size: 28px;
+}
+.members h4 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+.members p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.collegeinfo h4 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.65;
+  margin: 0 0 28px;
+}
+
+@media (max-width: 850px) {
+  .content-layout {
+    grid-template-columns: 1fr;
+  }
+  .nav-links {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 540px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    font-size: 13px;
+  }
+  .content-layout {
+    width: calc(100% - 28px);
+  }
+  .contact,
+  .college {
+    padding: 18px;
+  }
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}

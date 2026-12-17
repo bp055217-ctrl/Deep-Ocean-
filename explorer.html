@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore | Deep Ocean</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./explorer.css" />
+  </head>
+  <body class="explorer-page">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Deep Ocean home">
+        <span class="brand-mark" aria-hidden="true">≋</span>
+        <span class="brand-copy">
+          <strong>Deep Ocean</strong>
+          <small>Explore · Discover · Protect</small>
+        </span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-controls="main-navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="nav-links" id="main-navigation" aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./explorer.html">Explore</a>
+        <a href="./spiecies.html">Species</a>
+        <a href="./gallery.html">Gallery</a>
+        <a href="./contact.html">Contact</a>
+        <a class="auth-link" href="login.html">Log in</a>
+        <a class="auth-link auth-link-primary" href="create-account.html"
+          >Create account</a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <section class="explore-hero" aria-labelledby="explore-title">
+        <div class="explore-hero-content">
+          <p class="eyebrow">EXPLORE DEEP OCEAN</p>
+          <h1 id="explore-title">
+            Enter the world of<br /><span>Heaven and Hell</span><br />living
+            together
+          </h1>
+          <p class="explore-description">
+            From beautiful coral reefs filled with a variety of organisms to the
+            depths of the Mariana Trench hiding the secrets of the ocean.
+          </p>
+        </div>
+      </section>
+
+      <section class="topics-section" aria-labelledby="topics-title">
+        <p class="eyebrow">UNDERSTAND · DISCOVER · PROTECT</p>
+        <h2 id="topics-title">Explore our ocean challenges</h2>
+        <div class="topic-row" id="subtopic1">
+          <article class="topic-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS18BnJ5ZxHQznR8MkpbQpkmjUsXNAm742_cBowW2l_BYI7mQSNHo9Q3_Q&amp;s=10"
+              alt="Ocean pollution affecting marine environments"
+              width="900"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="topic-copy">
+              <h3>Ocean pollution</h3>
+              <p>
+                Ocean pollution is one of the leading causes of environmental
+                destruction and contamination of water bodies.
+              </p>
+            </div>
+          </article>
+          <article class="topic-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFs3qiMZwnp7UCOe7ytTBEGc7E6ZUvA5m8RcHsCDuZBwdyYKGvTs0ZEM&amp;s=10"
+              alt="Environmental effects of climate change"
+              width="900"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="topic-copy">
+              <h3>Climate change</h3>
+              <p>
+                Climate change is a growing threat to nature and ocean
+                ecosystems.
+              </p>
+            </div>
+          </article>
+        </div>
+        <div class="topic-row" id="subtopic2">
+          <article class="topic-card">
+            <img
+              src="https://assets.theoceancleanup.com/scaled/1200x675/app/uploads/2023/04/Large-220604_Guatemala_Helicopter_Val_S5_pic_324-scaled.jpg"
+              alt="Plastic waste collected in the water"
+              width="900"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="topic-copy">
+              <h3>Plastic Waste</h3>
+              <p>
+                Plastic waste is one of the sources of ocean pollution and harms
+                marine life.
+              </p>
+            </div>
+          </article>
+          <article class="topic-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh0NtV8e9XM1F8NZTvp8FE1NmzXxXv9Rcx0as2jbnf9hRd6s4qFF5JzkI&amp;s=10"
+              alt="Water scarcity affecting the environment"
+              width="900"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="topic-copy">
+              <h3>Water Scarcity</h3>
+              <p>
+                Water scarcity is a widespread problem that calls for careful
+                use and conservation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="ocean-facts" id="footer" aria-labelledby="facts-title">
+        <p class="eyebrow">BENEATH THE SURFACE</p>
+        <h2 id="facts-title">Facts from depths of ocean</h2>
+        <ul class="facts-list">
+          <li>
+            Oceans absorbe more than 90% of excess heat trapped in earth climate
+            system.
+          </li>
+          <li>
+            Ocean plants and plant-like organisms generates about 70% of earths
+            oxygen.
+          </li>
+          <li>91% of ocean species remains undiscorved and unclassified.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="./index.html"
+        ><span class="brand-mark" aria-hidden="true">≋</span
+        ><span class="brand-copy"><strong>Deep Ocean</strong></span></a
+      >
+      <span class="footer-tagline"
+        >Explore the depths. Protect the future.</span
+      >
+      <span class="copyright"
+        >© 2026 Deep Ocean. Made for ocean explorers.</span
+      >
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector(".nav-links");
+
+      function closeMenu() {
+        navigation.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("is-open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      navigation.addEventListener("click", (event) => {
+        if (event.target.closest("a")) closeMenu();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (
+          event.key === "Escape" &&
+          navigation.classList.contains("is-open")
+        ) {
+          closeMenu();
+          menuToggle.focus();
+        }
+      });
+
+      window
+        .matchMedia("(max-width: 780px)")
+        .addEventListener("change", closeMenu);
+    </script>
+  </body>
+</html>
