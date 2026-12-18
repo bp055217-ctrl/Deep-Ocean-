@@ -1,1 +1,1 @@
-Replace these FIVE files in the ROOT of your GitHub Deep-Ocean- repository: login.html, create-account.html, auth.css, auth.js, supabase-config.js. Keep the filenames exact. The old login.html/create-account.html in GitHub are demo versions with type=button and no scripts. The old supabase-config.js has an extra L after .co; this copy fixes it. No secret key is included. Enable Email provider in Supabase Auth. If Confirm email is enabled, configure email delivery and your Site URL. Test on your deployed site, not the GitHub code view.
+
